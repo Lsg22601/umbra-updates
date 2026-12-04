@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/Lsg22601/umbra-updates/releases/tag/android-v1.1.0",
-  "notes": "Новая главная и избранные серверы, виджеты на рабочий стол, приложение в 5 раз легче, меньше расход батареи."
+  "version": "1.1.1",
+  "url": "https://github.com/Lsg22601/umbra-updates/releases/tag/android-v1.1.1",
+  "notes": "Виджеты и плитка снова включают VPN, даже если Android выгрузил программу из памяти."
 }
