@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "url": "https://github.com/Lsg22601/umbra-updates/releases/tag/android-v1.1.1",
-  "notes": "Виджеты и плитка снова включают VPN, даже если Android выгрузил программу из памяти."
+  "version": "1.2.0",
+  "url": "https://github.com/Lsg22601/umbra-updates/releases/tag/android-v1.2.0",
+  "notes": "В «Маршрутах» приложения показаны иконками и названиями, выбор нескольких приложений сразу."
 }
