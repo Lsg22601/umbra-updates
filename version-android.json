@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/Lsg22601/umbra-updates/releases/tag/android-v1.2.0",
-  "notes": "В «Маршрутах» приложения показаны иконками и названиями, выбор нескольких приложений сразу."
+  "version": "1.2.1",
+  "url": "https://github.com/Lsg22601/umbra-updates/releases/tag/android-v1.2.1",
+  "notes": "Исправлен большой расход батареи при заблокированном экране с открытой Umbra; виджеты работают, даже если Android ограничил программу в фоне."
 }
